@@ -55,7 +55,7 @@
 |Ben's Bites|https://www.bensbites.co/|
 |AI Weekly [RSS](https://aiweekly.co/feed)|[Discover what AI experts are reading and sharing right now](https://aiweekly.co/)|
 |AIHOT 周报 [RSS](https://aihot.news/feed/weekly.xml)|中文 AI 周报，按栏目整理模型发布、研究和行业动态。|
-|Lynx 的技术博客 [RSS](https://blog.lynxflow.co/index.xml)|[blog.lynxflow.co](https://blog.lynxflow.co/) 中英双语 AI 工程、模型发布与原创深度研究博客（8,626 篇含 140 篇深度研究基准），配套 410 款 AI 工具索引 [lynxflow.co](https://www.lynxflow.co/)。|
+|Lynx 的技术博客 [RSS](https://blog.lynxflow.co/categories/deep-research/index.xml)|[blog.lynxflow.co](https://blog.lynxflow.co/) 中英双语 AI 工程、模型发布与原创深度研究博客（8,626 篇含 140 篇深度研究基准），配套 410 款 AI 工具索引 [lynxflow.co](https://www.lynxflow.co/)。|
 |Star Rocket 科技創業週報|https://blog.starrocket.io/star-rocket-newsletter/|
 |[Interconnected](https://interconnected.blog/)|Where Tech, Investing, Geopolitics Come Together|
 |生信爱好者周刊 [RSS](https://shixiangwang.github.io/weekly/feed_rss_created.xml)|https://shixiangwang.github.io/weekly/|
