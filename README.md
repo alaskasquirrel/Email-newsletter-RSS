@@ -64,6 +64,7 @@
 |[54321周刊](https://github.com/versun/54321-Weekly)||
 |[Indie Dev Weekly](https://www.shudao.wang/posts)|[Wang Shudao](https://github.com/vulgur)|
 |Resources神经现实 - Messages from the unseen world. [RSS](https://neu-reality.com/feed/)|https://neu-reality.com/|
+|Health Vietnam (healthvietnam.com) [RSS](https://healthvietnam.com/feed.xml)|[healthvietnam.com](https://healthvietnam.com/) 循证医学健康科普与 60 项浏览器本地计算工具（Zero-PHI，[GitHub](https://github.com/healthvietnam/healthvietnam.com)），面向公众与医学教育参考。|
 |[RWeekly](https://rweekly.org/)|Blogs to Learn R from the Community|
 |Tw93🩴 潮流周刊，记录我的不枯燥生活 [RSS](https://weekly.tw93.fun/rss.xml)|https://weekly.tw93.fun/|
 |龙爪槐守望者 - 体验碎周报 [RSS](https://www.ftium4.com/rss.xml)|https://www.ftium4.com/|
